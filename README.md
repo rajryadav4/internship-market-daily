@@ -11,7 +11,7 @@ Fields are guessed from job-title keywords.
 
 ## Latest: 2026-12-09
 
-**13,100** open postings · **207** posted in the last 24 hours · **1,630** in the last 7 days
+**13,100** open postings · **207** posted in the last 24 hours · **1,628** in the last 7 days
 
 ### By field
 | Field | Postings | Share |
