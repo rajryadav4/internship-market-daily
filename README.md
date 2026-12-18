@@ -9,58 +9,58 @@ Workable, SmartRecruiters and others). It contains **counts only**: no company n
 personal data. The pool is filtered to U.S. locations and tech roles, so it's a sample, not a census.
 Fields are guessed from job-title keywords.
 
-## Latest: 2026-12-16
+## Latest: 2026-12-17
 
-**16,457** open postings · **227** posted in the last 24 hours · **2,459** in the last 7 days
+**17,032** open postings · **206** posted in the last 24 hours · **2,434** in the last 7 days
 
 ### By field
 | Field | Postings | Share |
 | --- | ---: | ---: |
-| Software Engineering | 5,428 | 33.0% |
-| Other | 3,672 | 22.3% |
-| AI / ML | 2,584 | 15.7% |
-| Data | 2,005 | 12.2% |
-| Hardware / Embedded | 1,170 | 7.1% |
-| Quant / Research | 658 | 4.0% |
-| Cloud / DevOps / SRE | 421 | 2.6% |
-| Security | 195 | 1.2% |
-| Solutions / Consulting | 172 | 1.0% |
-| Mobile / Frontend | 152 | 0.9% |
+| Software Engineering | 5,705 | 33.5% |
+| Other | 3,760 | 22.1% |
+| AI / ML | 2,659 | 15.6% |
+| Data | 2,092 | 12.3% |
+| Hardware / Embedded | 1,192 | 7.0% |
+| Quant / Research | 670 | 3.9% |
+| Cloud / DevOps / SRE | 431 | 2.5% |
+| Security | 195 | 1.1% |
+| Solutions / Consulting | 177 | 1.0% |
+| Mobile / Frontend | 151 | 0.9% |
 
 ### Top 15 locations
 A posting that lists several states counts once in each.
 
 | State | Postings | Share |
 | --- | ---: | ---: |
-| California | 3,976 | 24.2% |
-| Remote | 1,604 | 9.7% |
-| New York | 1,463 | 8.9% |
-| Texas | 1,335 | 8.1% |
-| Massachusetts | 1,094 | 6.6% |
-| U.S., no state given | 1,092 | 6.6% |
-| Washington | 1,068 | 6.5% |
-| Virginia | 640 | 3.9% |
-| Illinois | 509 | 3.1% |
-| Ohio | 490 | 3.0% |
-| Pennsylvania | 422 | 2.6% |
-| Colorado | 379 | 2.3% |
-| North Carolina | 368 | 2.2% |
-| Maryland | 364 | 2.2% |
-| Georgia | 341 | 2.1% |
+| California | 4,084 | 24.0% |
+| Remote | 1,626 | 9.5% |
+| New York | 1,485 | 8.7% |
+| Texas | 1,355 | 8.0% |
+| Massachusetts | 1,156 | 6.8% |
+| U.S., no state given | 1,153 | 6.8% |
+| Washington | 1,093 | 6.4% |
+| Virginia | 647 | 3.8% |
+| Illinois | 531 | 3.1% |
+| Ohio | 531 | 3.1% |
+| Pennsylvania | 433 | 2.5% |
+| Colorado | 407 | 2.4% |
+| North Carolina | 380 | 2.2% |
+| Maryland | 375 | 2.2% |
+| Georgia | 352 | 2.1% |
 
 ### By source
 | Source | Postings | Share |
 | --- | ---: | ---: |
-| GitHub internship lists | 7,905 | 48.0% |
-| Adzuna | 3,226 | 19.6% |
-| Greenhouse | 2,440 | 14.8% |
-| Ashby | 2,007 | 12.2% |
-| Lever | 308 | 1.9% |
-| Workable | 194 | 1.2% |
-| SmartRecruiters | 132 | 0.8% |
-| BambooHR | 113 | 0.7% |
-| Rippling | 70 | 0.4% |
-| Other boards | 62 | 0.4% |
+| GitHub internship lists | 8,034 | 47.2% |
+| Adzuna | 3,541 | 20.8% |
+| Greenhouse | 2,490 | 14.6% |
+| Ashby | 2,036 | 12.0% |
+| Lever | 325 | 1.9% |
+| Workable | 205 | 1.2% |
+| SmartRecruiters | 144 | 0.8% |
+| BambooHR | 114 | 0.7% |
+| Rippling | 76 | 0.4% |
+| Other boards | 67 | 0.4% |
 
 ## Last 14 days
 | Date | Open postings | Posted in last 24h |
@@ -73,5 +73,6 @@ A posting that lists several states counts once in each.
 | 2026-12-14 | 15,415 | 164 |
 | 2026-12-15 | 15,884 | 198 |
 | 2026-12-16 | 16,457 | 227 |
+| 2026-12-17 | 17,032 | 206 |
 
 Full history: [`history.csv`](history.csv) · daily files: [`data/`](data/)
